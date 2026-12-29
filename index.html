@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filippo Menghini</title>
+<meta name="description" content="Filippo Menghini, lead developer full-stack. Piattaforme SaaS, dallo sviluppo alla produzione.">
+<meta name="theme-color" content="#0D1117">
+<style>
+@font-face{font-family:"Space Grotesk";src:url(fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color-scheme:dark;color:#c3cad5;font:400 18px/1.6 "Space Grotesk",system-ui,sans-serif;background:#0D1117 radial-gradient(rgba(138,180,248,.16) 1.2px,transparent 1.2px) 0 0/28px 28px}
+.page{min-height:100%;max-width:1280px;margin-inline:auto;padding:clamp(24px,4vw,48px) clamp(20px,5vw,64px);display:grid;grid-template-rows:auto 1fr auto;gap:40px}
+.mono,pre{font-family:"JetBrains Mono",ui-monospace,monospace}
+header{color:#F5F7FA;font-weight:600;font-size:20px}
+main{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(40px,5vw,80px);align-items:center}
+pre{margin:0;font-size:15px;line-height:1.7;color:#566277}
+.label{color:#8AB4F8;font-size:16px;margin:0 0 16px}
+h1{margin:0 0 24px;font-size:clamp(34px,4.3vw,52px);line-height:1.1;font-weight:600;letter-spacing:-.02em;color:#F5F7FA;text-wrap:balance}
+main p{max-width:36em}p{margin:0 0 16px}
+.stack{color:#9AA4B2;font-size:15px;margin:28px 0 0}
+p a{display:inline;padding:0}
+.vino{border-top:1px solid #263041;margin-top:36px;padding-top:32px}
+h2{margin:0 0 10px;font-size:24px;line-height:1.25;font-weight:600;color:#F5F7FA}.vino p:last-child{margin:0}
+footer{display:flex;flex-wrap:wrap;align-items:center;gap:4px 32px;color:#9AA4B2;font-size:16px}
+a{color:#8AB4F8;text-underline-offset:5px;display:inline-block;padding-block:9px}a:hover{color:#B8D0FA}
+a:focus-visible{outline:2px solid #8AB4F8;outline-offset:4px}
+@media(max-width:1080px){main{grid-template-columns:minmax(0,1fr);align-content:center}pre{font-size:clamp(10.5px,2.9vw,15px)}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>Filippo Menghini</header>
+  <main>
+<pre aria-hidden="true">var builder = WebApplication.CreateBuilder(args);
+var app = builder.Build();
+app.MapGet("/health", () =&gt; Results.Ok());
+app.Run();</pre>
+    <div>
+      <p class="label mono">// Lead Developer · full-stack</p>
+      <h1>Piattaforme SaaS, dallo sviluppo alla produzione.</h1>
+      <p>Guido lo sviluppo di <a href="https://www.magna-carta.cloud/">Magnacarta</a>, piattaforma documentale per gli studi di consulenza del lavoro. Ne seguo l’intero ciclo: architettura, codice, rilasci, infrastruttura.</p>
+      <p>Rispondere in produzione di ciò che si scrive cambia il modo di scriverlo: meno effetti speciali, più software che regge nel tempo.</p>
+      <p class="stack mono">C# · .NET · ASP.NET Core · Angular · TypeScript · MySQL</p>
+      <section class="vino">
+        <h2>Fuori orario, sommelier AIS.</h2>
+        <p>Curo la carta dei vini di <a href="https://cantinaveggiani.it/">Cantina Veggiani</a>, a Mercato Saraceno: oltre trecento etichette, vecchie annate comprese, pensate per accompagnare la cucina di Marcello.</p>
+        <p>Con dieci ospiti a servizio, c’è il tempo per raccontare il vino, oltre che per versarlo.</p>
+      </section>
+    </div>
+  </main>
+  <footer><a href="mailto:filippo@filippomenghini.it">filippo@filippomenghini.it</a><a href="https://www.linkedin.com/in/filippo-menghini/">LinkedIn</a></footer>
+</div>
+</body>
+</html>
